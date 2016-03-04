@@ -6,4 +6,7 @@ Welcome to the ibot wiki!
 * [Brain](https://github.com/harthur/brain) is a JavaScript neural network library, which could using it to approximate the XOR function.
 * [BigML](https://bigml.com/accounts/register/recommendedby/zixia) a machine learning cloud service, looks cool.
 
+* [Text Extraction API](https://dev.havenondemand.com/apis/extracttext#overview) - Extracts text from a file.
+* [Get pdf-attachments from Gmail as text](http://stackoverflow.com/a/26623198/1123955)
+
 # [Docker](Docker)
