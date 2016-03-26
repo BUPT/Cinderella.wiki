@@ -8,5 +8,6 @@ Welcome to the ibot wiki!
 
 * [Text Extraction API](https://dev.havenondemand.com/apis/extracttext#overview) - Extracts text from a file.
 * [Get pdf-attachments from Gmail as text](http://stackoverflow.com/a/26623198/1123955)
+* [use NLP tools](http://ictclas.nlpir.org/nlpir/) 
 
 # [Docker](Docker)
