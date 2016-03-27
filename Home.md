@@ -10,4 +10,6 @@ Welcome to the ibot wiki!
 * [Get pdf-attachments from Gmail as text](http://stackoverflow.com/a/26623198/1123955)
 * [use NLP tools](http://ictclas.nlpir.org/nlpir/) 
 
+* [The Unreasonable Effectiveness of Recurrent Neural Networks(recommended by zhangby)](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
+
 # [Docker](Docker)
