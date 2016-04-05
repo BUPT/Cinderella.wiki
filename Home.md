@@ -11,5 +11,7 @@ Welcome to the ibot wiki!
 * [use NLP tools](http://ictclas.nlpir.org/nlpir/) 
 
 * [The Unreasonable Effectiveness of Recurrent Neural Networks(recommended by zhangby)](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
+* [Deep Learning Summer School 2015 PDFs](http://docs.huihoo.com/deep-learning/deeplearningsummerschool/2015/)
+* [Deep Learning Summer School 2015 Schedule](https://sites.google.com/site/deeplearningsummerschool/schedule)
 
 # [Docker](Docker)
